@@ -5,7 +5,7 @@ titre_en: Chapter 9 — Python and basic algorithms
 description_fr: "Un cours court pour le lycée : variables, conditions, boucles, listes et fonctions ; comprendre et tester un programme, puis découvrir Euclide, la dichotomie et le crible. Dix exercices issus de sources identifiées, sans corrigés dans le PDF public."
 description_en: "A short high-school course: variables, conditions, loops, lists and functions; understanding and testing programs, then Euclid, bisection and the sieve. Ten exercises from identified sources; the public PDF contains no solutions."
 pages: 9
-page_debut: 114
+page_debut: 113
 source:
   concours: COMIMa — Python au lycée
   annee: 2026
